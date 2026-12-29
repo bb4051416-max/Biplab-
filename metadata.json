@@ -1,0 +1,8 @@
+{
+  "name": "Remix VoltPe",
+  "description": "Secure Indian fintech wallet, mobile \u0026 DTH recharge, commissions, and refer \u0026 earn app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
